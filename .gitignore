@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local learning notes, kept private, out of the public repo
+plan.md
+progress.md
+txt.txt
